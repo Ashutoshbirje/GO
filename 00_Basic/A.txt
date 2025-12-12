@@ -1,0 +1,230 @@
+# GO:
+
+--> cross-platform / Open-source / simple / efficient
+--> fast / popular / statically typed / compiled language
+--> Fast run time / compilation time 
+--> concurrency (goroutines / channel) / memory management
+--> Auto garbage collection
+--> Does not support class and object , inheritance
+
+# History:
+
+--> Developed by google in 2007
+
+# Application:
+
+--> Docker, github, Uber, Netflix, Youtube 
+
+# Use:
+
+--> Web-Dev / cloud-native development / computer program / high performance application
+
+# Compilation time : translating the code into an executable program
+
+# concurrency : performing multiple things out-of-order, or at the same time, without affecting the final outcome
+
+# statically typed : the variable types are known at compile time
+
+# Garbage Cleaning : Auto clean unnessary things
+
+# Installation:
+
+--> https://go.dev/dl/
+
+--> CMD : go version
+
+# Execution:
+
+--> go run .\(file_name)
+
+--> go build .\(file_name)
+
+--> .\(file_name)
+
+# Syntax:
+
+package main // contain executable code
+import ("fmt")
+
+func main() {
+  fmt.Println("Hello World!")
+}
+
+# Go-variable-type
+
+--> int / float32 / string / bool 
+
+--> var var_name type = value (inside / outside function)
+--> var var_name = value (inside / outside function)
+--> var var_name type (set to default value / inside / outside function)
+--> var_name := value (type of the variable is inferred from the value / inside function / assignment is needed)
+
+--> var v_name1, v_name2 type = v1, v2
+--> v_name1, v_name2 := v1, v2
+--> var ( v_name1 type , v_name2 type = value , v_name3 type = value )
+
+--> Rule (Camel/Pascal/Snake)
+
+# Go-constants-type
+
+--> unchagable / read-only
+--> const Const_name type = value
+--> Type constants (const Const_name type = value)
+--> Untyped constants (const Const_name = value)
+
+# Go Output Functions
+
+--> Print( ," ", "\n") // Adds whitespace when there is no strings 
+--> Println() // Adds the whitespace and newline 
+--> Printf() // It format arg based on the given formatting verb and then print It
+
+# Formating Verb:
+
+--> %V value
+--> %T type
+--> %% percentage sign
+--> String Formating Verbs
+--> Boolean Formating Verbs
+--> Float Formating Verbs
+
+# Data Type:
+
+--> bool
+--> int , uint
+--> float32, float64
+--> String
+
+# Array:
+
+--> var arr_name = [length]datatyype{values}
+--> var arr_name = [...]datatyype{values}
+
+--> arr_name := [length]datatyype{values}
+--> arr_name := [...]datatyype{values}
+
+--> Access the element arr_name[index]
+--> length of array len(arr_name)
+
+# Slices 
+
+--> Flexible length
+--> Creation of Slices
+
+1) Using Syntax
+--> slice_name := []datatype{values}
+
+2) Using Array
+--> myslice := myarray[start:end]
+
+3) Using make() function
+--> slice_name := make([]type, length, capacity)
+
+--> length of Slice len(slice_name)
+--> capacity of Slice cap(slice_name)
+--> Access the element slice_name[index]
+--> Append element to the slice slice_name = Append(slice_name1...,new_ele1...)
+
+# Operators:
+
+--> Arithmetic Operators
+--> Assignment Operators
+--> Comparison Operators
+--> Logical Operators
+--> Bitwise Operators
+
+# Condition:
+
+--> if statemant
+
+if condition {
+  // code to be executed if condition is true
+}
+
+--> if else statemant
+
+if condition {
+  // code to be executed if condition is true
+} else {
+   // code to be executed if condition1 and condition2 are both false
+}
+
+--> else if statemant
+
+if condition1 {
+   // code to be executed if condition1 is true
+} else if condition2 {
+   // code to be executed if condition1 is false and condition2 is true
+} else {
+   // code to be executed if condition1 and condition2 are both false
+}
+
+--> Nested if Statement
+
+if condition1 {
+   // code to be executed if condition1 is true
+  if condition2 {
+     // code to be executed if both condition1 and condition2 are true
+  }
+}
+
+--> Switch Statement
+
+switch expression {
+  case x:
+   // code block
+  case y:
+   // code block
+  case z:
+  ...
+  default:
+   // code block
+}
+
+# Loops
+
+--> For loop 
+
+for statement1; statement2; statement3 {
+   // code to be executed for each iteration
+}
+
+--> Nested loop
+
+# Range keyword 
+
+for index, value := range array|slice|map {
+   // code to be executed for each iteration
+}
+
+# Continue and Break
+
+# function
+
+--> Syntax
+
+func FunctionName() {
+  // code to be executed
+}
+
+func FunctionName(param1 type, param2 type) type {
+  // code to be executed
+  return output
+}
+
+FunctionName()
+
+--> Parameter and argument
+
+--> Return value / Nameed return value / Multiple return value
+
+
+# structure
+
+type struct_name struct {
+  member1 datatype;
+  member2 datatype;
+  member3 datatype;
+  ...
+}
+
+# Map:
